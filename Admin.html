@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - CarePoint</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h2>CarePoint Admin</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h1>Admin Dashboard</h1>
+        <p>Welcome to CarePoint administration panel.</p>
+
+        <div class="doctor-list">
+
+            <div class="doctor-card">
+                <h2>Total Doctors</h2>
+                <h1>3</h1>
+            </div>
+
+            <div class="doctor-card">
+                <h2>Total Patients</h2>
+                <h1>25</h1>
+            </div>
+
+            <div class="doctor-card">
+                <h2>Total Appointments</h2>
+                <h1>18</h1>
+            </div>
+
+        </div>
+
+        <h2>Appointment Management</h2>
+
+        <div class="appointment-card">
+            <p><strong>Patient:</strong> Sample Patient</p>
+            <p><strong>Doctor:</strong> Dr. Rahul Sharma</p>
+            <p><strong>Date:</strong> 10 December 2026</p>
+            <p><strong>Status:</strong> Pending</p>
+
+            <button onclick="alert('Demo: Appointment approved')">
+                Approve
+            </button>
+
+            <button onclick="alert('Demo: Appointment rejected')">
+                Reject
+            </button>
+        </div>
+
+        <h2>Admin Options</h2>
+
+        <p><a href="doctors.html">View Doctors</a></p>
+        <p><a href="my-appointments.html">View Appointments</a></p>
+        <p><a href="booking.html">Create Appointment</a></p>
+
+    </section>
+
+</body>
+</html>
